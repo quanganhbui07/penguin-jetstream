@@ -1,5 +1,5 @@
 // Run from the project root on a desktop JDK:
-// javac -d build *.java tests/GameplayTest.java && java -cp build:. GameplayTest
+// javac -d build src/*.java tests/GameplayTest.java && java -cp build:. GameplayTest
 public class GameplayTest extends BuiGame {
     private int tick;
 
