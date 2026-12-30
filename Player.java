@@ -18,8 +18,6 @@ public class Player extends Entity {
    //Remaining Hit Points (HP) -- indicates the number of "hits" (ie collisions
    //with Avoids) that the player can take before the game is over
    private int hp;
-   private int height;
-   private int width;
    
    
    public Player(){
@@ -38,8 +36,6 @@ public class Player extends Entity {
       super(x, y, width, height, image);
       this.hp = STARTING_HP;
       this.moveDist = DEFAULT_MOVEMENT_DIST;
-      this.height = height;
-      this.width = width;
    }
    
    
@@ -47,7 +43,6 @@ public class Player extends Entity {
    //(i.e. the number of pixels the Player Entity moves by when
    //the user presses the arrow keys to move)
    public int getMoveDist(){
-       //implement me!
        return this.moveDist;
    }
    
@@ -63,11 +58,11 @@ public class Player extends Entity {
    }
 
    public int getPlayerWidth() {
-    return this.width;
+    return getWidth();
    }
 
    public int getPlayerHeight() {
-    return this.height;
+    return getHeight();
    }
 
    public void setPlayerHeight(int height) {
@@ -79,11 +74,11 @@ public class Player extends Entity {
    }
 
    public void setPlayerImage(String image) {
-
+    setImage(image);
    }
 
    public int getOriginalSpeed() {
-    return this.DEFAULT_MOVEMENT_DIST;
+    return DEFAULT_MOVEMENT_DIST;
    }
    
    //Set the player's HP to a specific value.
